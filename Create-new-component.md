@@ -6,6 +6,8 @@
 Instructions:
 1. Create new folder for the component. Folder name is component name. Full Capitalize.
 
+If component is child component, create folder inside parent folder.
+
 2. Create `index.tsx` inside that directory.
 
 3. Write unit test under that directory, file named `[Component_Name][.spec][.ts/x]`
