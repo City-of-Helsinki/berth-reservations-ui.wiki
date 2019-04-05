@@ -4,17 +4,16 @@
     + Have general purpose/idea what is the component about.
 
 Instructions:
-1. Create new folder for the component. Folder name is component name. Full Capitalize.
+1. Create new folder for the component. Folder name is component name. Full lowercase.
 
     If component is child component, create folder inside parent folder.
 
-2. Create `index.tsx` inside that directory.
+2. Create `ComponentName.tsx` inside that directory. [Capitalized]
 
 3. Write unit test under that directory, file named `[Component_Name][.spec][.ts/x]`
 
-4. Create stylesheet file if necessary, file named `_styles.scss`
+4. Create stylesheet file if necessary, file named `componentName.scss`
 
-5. Import that scss file to nearest parent `_styles.scss` so you can use all the global variable and mixin.
- If stylesheet file was import to the Ts component, try to use partial variable / mixins from config.
+5. Try to use partial variable / mixins from config. Import stylesheet in component ts file
 
 6. Type definition for component should be written as well inside the component if it's short. If it's long, create new file name `types.ts` and define your typing there.
