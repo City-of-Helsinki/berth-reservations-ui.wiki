@@ -13,8 +13,10 @@ Instructions:
 
 3. Write unit test under that directory, file named `[ComponentName][.spec][.ts/x]`
 
-4. Create stylesheet file if necessary, file named `componentName.scss` [Camelcase text]
+4. Create stylesheet file if necessary, file named `ComponentName.scss` [Uppercase text]. Import this file in component under component folder. 
 
-5. Try to use partial variable / mixins from config. Import stylesheet in component ts file
+5. Try to use partial variable / mixins from config. Import stylesheet in component ts file.
+`SASS_ENV` is taking into used in this project, make sure you have your .env.development.local
+- Helsinki SASS var from `open-city-design` for example `fonts.scss` can be import with `@import 'helsinki/fonts'` as alias.
 
 6. Type definition for component should be written as well inside the component if it's short. If it's long, create new file name `types.ts` and define your typing there.
